@@ -1,0 +1,428 @@
+<!DOCTYPE HTML5>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale 1.0">
+    
+    <title>E-commerce wibsite card informations</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap">
+<link rel="icon" type="image/png" href="Logo.PNG">
+    <style>
+        
+        /* GLOBAL */
+
+            *{
+                margin:0;
+                padding:0;
+                box-sizing:border-box;
+                font-family:'Inter',sans-serif;
+            }
+
+             body{
+                background:#0f172a;
+                color:#f1f5f9;
+                line-height:1.7;
+            }
+
+            .container{
+                max-width:1200px;
+                margin:auto;
+                padding:0 30px;
+            }
+
+        /* HEADER */
+
+             header{
+                background:#020617;
+                padding:20px 0;
+            }
+
+            nav{
+                display:flex;
+                justify-content:space-between;
+                align-items:center;
+            }
+
+            .logo{
+                color:#38bdf8;
+                font-weight:700;
+                font-size:22px;
+            }
+
+            nav a{
+                color:white;
+                text-decoration:none;
+                margin-left:25px;
+                font-weight:500;
+                transition:0.3s;
+            }
+
+            nav a:hover{
+                color:#38bdf8;
+            }
+
+        /* HERO */
+
+            .hero{
+                padding:100px 0;
+                text-align:center;
+                background:linear-gradient(120deg,#020617,#1e293b);
+            }
+
+            .hero h1{
+                font-size:48px;
+                margin-bottom:20px;
+            }
+
+            .hero p{
+                max-width:750px;
+                margin:auto;
+                color:#cbd5f5;
+            }
+
+            .price{
+                font-size:46px;
+                color:#38bdf8;
+                margin:30px 0;
+            }
+
+        /* BUTTON */
+
+            .btn{
+                display:inline-block;
+                padding:14px 30px;
+                background:#38bdf8;
+                color:#020617;
+                text-decoration:none;
+                font-weight:600;
+                border-radius:8px;
+                cursor:pointer;
+                transition:0.3s;
+            }
+
+            .btn:hover{
+                background:#0ea5e9;
+            }
+
+        /* SECTION */
+
+            .section{
+                padding:90px 0;
+            }
+
+            .section-title{
+                text-align:center;
+                font-size:34px;
+                margin-bottom:50px;
+                color:#38bdf8;
+            }
+
+        /* FEATURES */
+
+            .features{
+                display:grid;
+                grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+                gap:30px;
+            }
+
+            .feature{
+                background:#1e293b;
+                padding:30px;
+                border-radius:10px;
+                transition:0.3s;
+            }
+
+            .feature:hover{
+                transform:translateY(-6px);
+            }
+
+        /* PROCESS */
+
+            .process{
+                display:grid;
+                grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+                gap:25px;
+            }
+
+            .step{
+                background:#1e293b;
+                padding:25px;
+                border-radius:10px;
+            }
+
+        /* CTA */
+
+            .cta{
+                text-align:center;
+                padding:100px 0;
+                background:#020617;
+            }
+
+        /* POPUP */
+
+            .popup{
+                position:fixed; 
+                top:0;
+                left:0;
+                width:100%;
+                height:100%;
+                background:rgba(0,0,0,0.85);
+                display:none;
+                justify-content:center;
+                align-items:center;
+            }
+
+            .popup-content{
+                background:#020617;
+                padding:40px;
+                border-radius:10px;
+                width:420px;
+            }
+
+            .popup-content input{
+                width:100%;
+                padding:12px;
+                margin-bottom:12px;
+                border:none;
+                border-radius:6px;
+            }
+
+            .pay-btn{
+                width:100%;
+                padding:14px;
+                background:#22c55e;
+                border:none;
+                color:white;
+                font-weight:600;
+                border-radius:6px;
+                cursor:pointer;
+            }
+
+            .close{
+                float:right;
+                cursor:pointer;
+                font-size:20px;
+            }
+
+        /* FOOTER */
+
+            footer{
+                background:#020617;
+                text-align:center;
+                padding:40px;
+                color:#94a3b8;
+                margin-top:60px;
+            }
+
+    </style>
+
+</head>
+
+    </style>
+</head>
+
+    <body>
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">danieldabli.dev</div>
+
+<div>
+
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="portfolio.html">Portfolio</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="hire.html">Hire me</a>
+</div>
+
+</nav>
+
+</div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="container">
+
+<h1>E-commerce Website Development</h1>
+
+<p>
+
+Launch a powerful online store with secure payments, product management,
+and a seamless shopping experience for your customers.
+
+</p>
+
+<div class="price">$2000+</div>
+
+<button class="btn" onclick="openPopup()">Start Your Store</button>
+
+</div>
+
+</section>
+
+<!-- FEATURES -->
+
+<section class="section">
+
+<div class="container">
+
+<h2 class="section-title">Store Features</h2>
+
+<div class="features">
+
+<div class="feature">
+<h3>Product Management</h3>
+<p>Add, edit, and manage unlimited products.</p>
+</div>
+
+<div class="feature">
+<h3>Secure Online Payments</h3>
+<p>Integration with Stripe, PayPal and other payment gateways.</p>
+</div>
+
+<div class="feature">
+<h3>Shopping Cart System</h3>
+<p>Fully functional cart and checkout experience.</p>
+</div>
+
+<div class="feature">
+<h3>Order Management</h3>
+<p>Track orders and manage customers easily.</p>
+</div>
+
+<div class="feature">
+<h3>Mobile Optimized</h3>
+<p>Your store works perfectly on all devices.</p>
+</div>
+
+<div class="feature">
+<h3>SEO Optimized Store</h3>
+<p>Optimized product pages for Google ranking.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PROCESS -->
+
+<section class="section">
+
+<div class="container">
+
+<h2 class="section-title">My Development Process</h2>
+
+<div class="process">
+
+<div class="step">
+<h3>Strategy</h3>
+<p>Understanding your products and market.</p>
+</div>
+
+<div class="step">
+<h3>Store Design</h3>
+<p>Creating a high-converting user experience.</p>
+</div>
+
+<div class="step">
+<h3>Development</h3>
+<p>Building your secure and scalable online store.</p>
+</div>
+
+<div class="step">
+<h3>Testing</h3>
+<p>Ensuring smooth checkout and performance.</p>
+</div>
+
+<div class="step">
+<h3>Launch</h3>
+<p>Your store goes live and ready to sell.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+
+<div class="container">
+
+<h2>Ready to Launch Your Online Store?</h2>
+
+<p>Start selling your products with a powerful e-commerce website.</p>
+
+<button class="btn" onclick="openPopup()">Order This Service</button>
+
+</div>
+
+</section>
+
+<!-- POPUP FORM -->
+
+<div class="popup" id="paymentPopup">
+
+<div class="popup-content">
+
+<span class="close" onclick="closePopup()">✕</span>
+
+<h2>Start Your E-commerce Project</h2>
+
+<form>
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="text" placeholder="Business Name">
+
+<input type="text" placeholder="Country">
+
+<input type="text" placeholder="Phone Number">
+
+<button class="pay-btn">Proceed to Payment</button>
+
+</form>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>© 2026 Daniel Aquilas Dabli | Web Developer & SEO Specialist</p>
+
+</footer>
+
+<script>
+
+function openPopup(){
+document.getElementById("paymentPopup").style.display="flex";
+}
+
+function closePopup(){
+document.getElementById("paymentPopup").style.display="none";
+}
+
+</script>
+
+    </body>
+</html>

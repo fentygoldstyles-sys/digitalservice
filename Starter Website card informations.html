@@ -1,0 +1,457 @@
+<!DOCTYPE HTML5>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta content="viewport" class="width=device-width, initial-scale 1.0">
+
+    <title>Starter Website card informations</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap">
+    <link rel="icon" type="image/png" href="Logo.PNG">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <style>
+
+        /* GLOBAL */
+
+            *{
+                margin:0;
+                padding:0;
+                box-sizing:border-box;
+                font-family:'Inter',sans-serif;
+            }
+
+            body{
+                background:#0f172a;
+                color:#f1f5f9;
+                line-height:1.7;
+            }
+
+            .container{
+                max-width:1200px;
+                margin:auto;
+                padding:0 30px;
+            }
+
+        /* HEADER */
+
+            header{
+                background:#020617;
+                padding:20px 0;
+            }
+
+            nav{
+                display:flex;
+                justify-content:space-between;
+                align-items:center;
+            }
+
+            .logo{
+                color:#38bdf8;
+                font-weight:700;
+                font-size:22px;
+            }
+
+            nav a{
+                color:white;
+                text-decoration:none;
+                margin-left:25px;
+                font-weight:500;
+                transition:0.3s;
+            }
+
+            nav a:hover{
+                color:#38bdf8;
+            }
+
+        /* HERO */
+
+            .hero{
+                padding:100px 0;
+                background:linear-gradient(120deg,#020617,#1e293b);
+                text-align:center;
+            }
+
+            .hero h1{
+                font-size:48px;
+                margin-bottom:20px;
+            }
+
+            .hero p{
+                max-width:700px;
+                margin:auto;
+                color:#cbd5f5;
+            }
+
+            .price{
+                font-size:46px;
+                color:#38bdf8;
+                margin:30px 0;
+            }
+
+        /* BUTTON */
+
+            .btn{
+                display:inline-block;
+                padding:14px 28px;
+                background:#38bdf8;
+                color:#020617;
+                text-decoration:none;
+                font-weight:600;
+                border-radius:8px;
+                transition:0.3s;
+                cursor:pointer;
+            }
+
+            .btn:hover{
+                background:#0ea5e9;
+            }
+
+        /* SECTION */
+
+            .section{
+                padding:90px 0;
+            }
+
+            .section-title{
+                font-size:34px;
+                margin-bottom:40px;
+                text-align:center;
+                color:#38bdf8;
+            }
+
+        /* FEATURES */
+
+            .features{
+                display:grid;
+                grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+                gap:30px;
+            }
+
+            .feature-card{
+                background:#1e293b;
+                padding:30px;
+                border-radius:10px;
+                transition:0.3s;
+            }
+
+            .feature-card:hover{
+                transform:translateY(-6px);
+            }
+
+        /* PROCESS */
+
+            .process{
+                display:grid;
+                grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+                gap:25px;
+            }
+
+            .step{
+                background:#1e293b;
+                padding:25px;
+                border-radius:10px;
+            }
+
+        /* TESTIMONIAL */
+
+            .testimonial{
+                background:#1e293b;
+                padding:30px;
+                border-radius:10px;
+                text-align:center;
+                max-width:700px;
+                margin:auto;
+            }
+
+        /* CTA */
+
+            .cta{
+                text-align:center;
+                padding:100px 0;
+                background:#020617;
+            }
+
+        /* POPUP */
+
+            .popup{
+                position:fixed;
+                top: 10px;;
+                left: 10px;;
+                width: 100%;
+                height:100%;
+                background:rgba(0,0,0,0.8);
+                display:none;
+                justify-content:center;
+                align-items:center;
+            }
+
+            .popup-content{
+                background:#020617;
+                padding:40px;
+                border-radius:10px;
+                width:400px;
+            }
+
+            .popup-content h2{
+                margin-bottom:20px;
+            }
+
+            .popup-content input{
+                width:100%;
+                padding:12px;
+                margin-bottom:12px;
+                border:none;
+                border-radius:6px;
+                list-style-type: lower-latin;
+            }
+
+            .pay-btn{
+                width:100%;
+                padding:14px;
+                background:#22c55e;
+                border:none;
+                color:white;
+                font-weight:600;
+                border-radius:6px;
+                cursor:pointer;
+            }
+
+            .close{
+                float:right;
+                cursor:pointer;
+                font-size:20px;
+            }
+
+            footer{
+                background:#020617;
+                text-align:center;
+                padding:40px;
+                color:#94a3b8;
+                margin-top:60px;
+            }
+
+    </style>
+</head>
+
+<body>
+    
+    <header>
+
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <link rel="icon" type="image/png" href="Logo.PNG">
+                </div>
+                <div>
+                    <a href="index.html">Acceuil</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="portfolio.html">Portfolio</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="hire.html">Hire me</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+
+<section class="hero">
+
+<div class="container">
+
+<h1>Starter Website Package</h1>
+
+<p>Professional website designed for startups and small businesses who want a powerful online presence.</p>
+
+<div class="price">$500</div>
+
+<button class="btn" onclick="openPopup()">Order This Service</button>
+
+</div>
+
+</section>
+
+<!-- FEATURES -->
+
+<section class="section">
+
+<div class="container">
+
+<h2 class="section-title">What You Get</h2>
+
+<div class="features">
+
+<div class="feature-card">
+<h3>5 Professional Pages</h3>
+<p>Home, About, Services, Blog and Contact pages designed for your brand.</p>
+</div>
+
+<div class="feature-card">
+<h3>Mobile Responsive</h3>
+<p>Your website will look perfect on all devices.</p>
+</div>
+
+<div class="feature-card">
+<h3>SEO Ready Structure</h3>
+<p>Optimized HTML structure for search engines.</p>
+</div>
+
+<div class="feature-card">
+<h3>Fast Performance</h3>
+<p>Optimized for speed and performance.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PROCESS -->
+
+<section class="section">
+
+<div class="container">
+
+<h2 class="section-title">My Development Process</h2>
+
+<div class="process">
+
+<div class="step">
+<h3>Research</h3>
+<p>Understanding your business and audience.</p>
+</div>
+
+<div class="step">
+<h3>Design</h3>
+<p>Creating modern UI and UX.</p>
+</div>
+
+<div class="step">
+<h3>Development</h3>
+<p>Building a fast and scalable website.</p>
+</div>
+
+<div class="step">
+<h3>Launch</h3>
+<p>Deploying and testing your website.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TESTIMONIAL -->
+
+<section class="section">
+
+<div class="container">
+
+<h2 class="section-title">Client Feedback</h2>
+
+<div class="testimonial">
+
+<p>"Daniel built an amazing website for our company. Professional, fast and SEO optimized."</p>
+
+<strong>— Business Owner</strong>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+
+<div class="container">
+
+<h2>Ready to Start Your Website?</h2>
+
+<p>Let's build a powerful digital presence for your business.</p>
+
+<button class="btn" onclick="openPopup()">Start This Project</button>
+
+</div>
+
+</section>
+
+<!-- POPUP PAYMENT -->
+
+<div class="popup" id="paymentPopup">
+
+<div class="popup-content">
+
+<span class="close" onclick="closePopup()"></span>
+
+<h2>Order This Service</h2>
+
+<form id="paiement-form">
+  <label for="name">name :</label>
+  <input type="text" id="name" name="name" pattern="[A-Za-z\s]{2,50}" required>
+  <span id="name-error" class="error-message"></span>
+
+  <label for="adresse">Adresse :</label>
+  <input type="text" id="adresse" name="adresse" pattern="[A-Za-z0-9\s,]{5,100}" required>
+  <span id="adresse-error" class="error-message"></span>
+
+  <label for="Country">Country :</label>
+  <select id="Country" name="Country" required>
+  <option value="">Select Country</option>
+  <option value="Benin">Bénin</option>
+  <option value="Burkina Faso">Burkina Faso</option>
+  <option value="Cote d'Ivoire">Côte d'Ivoire</option>
+  <option value="Mali">Mali</option>
+  <option value="Niger">Niger</option>
+  <option value="Senegal">Sénégal</option>
+  <option value="Togo">Togo</option>
+  <!-- Ajoutez d'autres pays ici -->
+</select>
+
+            <label for="postal code or ZIP">Postal Code or ZIP :</label>
+             <input type="text" id="postal code" name="postal code" pattern="[0-9]{5}" required>
+             <span id="postal code-error" class="error-message"></span>
+
+  <label for="phone number">Phone number :</label>
+  <input type="number" id="number" name="phone number" pattern="[0-9]{8,15}" required>
+  <span id="telephone-error" class="error-message"></span>
+
+  <label for="email">Email :</label>
+  <input type="email" id="email" name="email" required>
+  <span id="email-error" class="error-message"></span>
+
+    <button class="pay-btn">NEXT</button>
+
+</form>
+
+</form>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>© 2026 Daniel Aquilas Dabli | Web Developer & SEO Specialist</p>
+
+</footer>
+
+<script>
+
+function openPopup(){
+document.getElementById("paymentPopup").style.display="flex";
+}
+
+function closePopup(){
+document.getElementById("paymentPopup").style.display="none";
+}
+
+</script>
+
+</body>
+</html>
